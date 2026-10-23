@@ -1065,6 +1065,9 @@ mod test {
         let mut right_ctx = context;
         right_ctx.target = Target::Right;
         let result = get_prompt_with_cache(&right_ctx, &cache, "$character");
-        assert!(!result.contains('\n'), "right prompts should not have newlines");
+        assert!(
+            !result.contains('\n'),
+            "right prompts should not have newlines"
+        );
     }
 }
